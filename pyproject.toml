@@ -1,0 +1,22 @@
+[project]
+name = "appstpa"
+version = "1.0.0"
+description = "Desktop tool for STPA safety analysis, STRIDE security analysis and requirement conflict detection"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PyQt5>=5.15.9,<5.16",
+    # 5.15.2 is the last PyQt5-Qt5 release with Windows wheels
+    "PyQt5-Qt5==5.15.2",
+    "reportlab>=4.0,<5",
+]
+
+[dependency-groups]
+dev = [
+    # Build the Windows executable: uv run pyinstaller app.py
+    "pyinstaller>=6.0",
+]
+
+[tool.uv]
+# The app is run as a script (app.py), not installed as a package
+package = false

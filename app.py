@@ -48,15 +48,13 @@ Dictionary.init_default_elements_dictionary()
 # Dictionary.init_elements_dictionary()
 Dictionary.init_safety_elements_dictionary()
 
+# Setup (see README.md): uv sync
+
 # Compile the interface:
-# pip install pyuic5-tool
-# pyuic5 -x mainwindow.ui -o ui_mainwindow.py
+# uv run pyuic5 -x mainwindow.ui -o ui_mainwindow.py
 
 # Generate installer
-# pip install pyinstaller
-# pyinstaller app.py
-# pyinstaller --paths .\venv\Lib\site-packages\ app.py
-# pyinstaller --onefile --paths .\venv\Lib\site-packages\ app.py
+# uv run pyinstaller --onefile app.py
 
 # MAIN VARS
 # owlready2.JAVA_EXE = Constant.JAVA_PATH
